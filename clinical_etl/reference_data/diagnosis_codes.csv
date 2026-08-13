@@ -1,0 +1,32 @@
+canonical_name,icd10_code,aliases
+Allergic rhinitis,J30.9,allergic rhinitis|hay fever|nasal allergies
+Asthma,J45.909,asthma|reactive airway disease
+Essential hypertension,I10,hypertension|high blood pressure|htn
+Type 2 diabetes mellitus,E11.9,type 2 diabetes|diabetes mellitus|dm type 2|niddm
+Gastroesophageal reflux disease,K21.9,gerd|gastroesophageal reflux disease|acid reflux
+Hyperlipidemia,E78.5,hyperlipidemia|dyslipidemia|high cholesterol
+Coronary artery disease,I25.10,coronary artery disease|cad|coronary artery disease without angina
+Obesity,E66.9,obesity|morbid obesity
+Pneumonia,J18.9,pneumonia|community acquired pneumonia
+Urinary tract infection,N39.0,urinary tract infection|uti
+Osteoarthritis,M19.90,osteoarthritis|degenerative joint disease|dja
+Major depressive disorder,F32.9,depression|major depressive disorder|mdd
+Generalized anxiety disorder,F41.9,anxiety|generalized anxiety disorder|gad
+Chronic obstructive pulmonary disease,J44.9,copd|chronic obstructive pulmonary disease
+Atrial fibrillation,I48.91,atrial fibrillation|afib|a fib
+Congestive heart failure,I50.9,congestive heart failure|chf|heart failure
+Low back pain,M54.5,low back pain|lumbago|back pain
+Headache,R51,headache|cephalgia
+Acute pharyngitis,J02.9,pharyngitis|sore throat
+Acute sinusitis,J01.90,sinusitis|acute sinusitis
+Atopic dermatitis,L20.9,eczema|atopic dermatitis|dermatitis
+Chronic kidney disease,N18.9,chronic kidney disease|ckd|renal insufficiency
+Hypothyroidism,E03.9,hypothyroidism|underactive thyroid
+Anemia,D64.9,anemia|anaemia
+Migraine,G43.909,migraine|migraine headache
+Osteoporosis,M81.0,osteoporosis
+Benign prostatic hyperplasia,N40.0,bph|benign prostatic hyperplasia|prostatic hypertrophy
+Cellulitis,L03.90,cellulitis
+Otitis media,H66.90,otitis media|ear infection
+Deep vein thrombosis,I82.409,dvt|deep vein thrombosis
+Peripheral neuropathy,G62.9,peripheral neuropathy|neuropathy

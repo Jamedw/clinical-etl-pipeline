@@ -1,0 +1,14 @@
+.git
+.gitignore
+.env
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+data/*.jsonl
+data/*.db
+eval/results/*.json
+.venv
+venv
+*.egg-info
+README.md
